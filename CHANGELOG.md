@@ -2,6 +2,15 @@
 
 Each version's section is also its release page on GitHub. Newest first.
 
+## 0.1b15 (2026-12-25)
+
+- **Fixed: Delete in the frame strip closed the program.** Clicking Delete under the page (on an animation
+  that fits in the strip) ended CharEdit at once, with the unsaved work. The key (Alt+Delete) and the
+  Animate menu were not affected. Thanks to the sysop who reported it.
+- **Fixed: Delete and Merge in the Layers panel closed the program** when they left the page with one layer.
+- A new test clicks every spot of the frame strip and the Layers panel, on the first, middle and last frame,
+  so a button of this kind cannot do it again unnoticed.
+
 ## 0.1b14 (2026-10-17)
 
 - **Lock a layer** (Lock in the Layers panel, Page > Lock the layer): no tool changes it, so you can draw

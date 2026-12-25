@@ -161,6 +161,7 @@ func (a *App) drawStrip(u *UI, r Rect) {
 		a.playSpeed = i
 	})
 	right := r.x + r.w - w - 8
+	n = a.nFrames() // a button may just have added or deleted a frame
 
 	// A stream that shows several pictures: offered as frames.
 	if n == 1 && (a.split.clears >= 2 || a.split.homes >= 2) && !a.dirty {

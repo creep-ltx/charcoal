@@ -99,6 +99,9 @@ func (a *App) drawLayers(u *UI, x, y, w int) int {
 			b.do()
 		}
 	}
+	if a.layers == nil { // Delete or Merge just left one layer: the rest is drawn at the next pass
+		return fl.y + h
+	}
 	if u.button(fl.place(buttonW("Lock")), "Lock", a.layers[a.lay].locked, actionByID["layer_lock"].help) != nil {
 		a.toggleLock(a.lay)
 	}
